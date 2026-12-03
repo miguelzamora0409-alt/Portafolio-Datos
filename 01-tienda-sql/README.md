@@ -44,6 +44,10 @@ Base de datos de una tienda de ropa hecha en MySQL. Guarda clientes, productos, 
 
 \- 06-datos-ventas.sql: datos de prueba de ventas y detalle
 
+\- 07-group-by.sql: unidades vendidas por producto con GROUP BY
+
+\- 08-ingresos-por-producto.sql: ingresos por producto con SUM y ORDER BY
+
 \- tienda-completo.sql: copia completa de la base (tablas y datos)
 
 
@@ -61,6 +65,8 @@ Base de datos de una tienda de ropa hecha en MySQL. Guarda clientes, productos, 
 \- Unir tablas con JOIN
 
 \- Exportar una base de datos con Data Export
+
+\- Agrupar y resumir datos con GROUP BY y SUM
 
 
 
