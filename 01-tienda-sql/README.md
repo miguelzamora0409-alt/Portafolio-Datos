@@ -48,6 +48,8 @@ Base de datos de una tienda de ropa hecha en MySQL. Guarda clientes, productos, 
 
 \- 08-ingresos-por-producto.sql: ingresos por producto con SUM y ORDER BY
 
+\- 09-total-por-cliente.sql: total gastado por cliente uniendo 4 tablas
+
 \- tienda-completo.sql: copia completa de la base (tablas y datos)
 
 
