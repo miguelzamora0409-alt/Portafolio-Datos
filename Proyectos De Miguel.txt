@@ -1,0 +1,13 @@
+01-tienda-sql
+  02-analisis-datos-ecuador
+  03-dashboard-powerbi
+  04-python-sql
+  05-ia-y-bases-de-datos
+Los proyectos, de a poco
+
+Tienda en SQL: diseñas una base de datos (clientes, productos, ventas) y respondes 20 preguntas con consultas.
+Análisis de datos reales: descargas datos abiertos de Ecuador, los limpias y los analizas con SQL.
+Dashboard en Power BI con los datos del proyecto 2.
+Python + SQL: conectas Python a tu base de datos.
+IA aplicada: usas IA para generar consultas y resúmenes sobre tus propias bases de datos.
+Contraseña de MYSQL:0952104594

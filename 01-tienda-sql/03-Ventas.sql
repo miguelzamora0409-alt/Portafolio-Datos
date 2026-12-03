@@ -1,0 +1,3 @@
+Use Tienda;
+Describe ventas;
+
